@@ -1,0 +1,11 @@
+{
+  "homepage": "dragonex://home",
+  "search_engine": "https://www.google.com/search?q={query}",
+  "download_dir": "%USERPROFILE%/Downloads/Dragonex",
+  "ad_blocking": true,
+  "tracker_blocking": true,
+  "warn_on_high_risk": true,
+  "theme": "dark",
+  "blocklist_url": "",
+  "custom_blocked_domains": []
+}

@@ -1,0 +1,19 @@
+{
+  "known_bad_sha256": [],
+  "block_domains": [
+    "doubleclick.net",
+    "googlesyndication.com",
+    "google-analytics.com",
+    "googletagmanager.com",
+    "scorecardresearch.com",
+    "adservice.google.com"
+  ],
+  "tracker_domains": [
+    "facebook.net",
+    "connect.facebook.net",
+    "analytics.twitter.com",
+    "hotjar.com",
+    "segment.io",
+    "mixpanel.com"
+  ]
+}
